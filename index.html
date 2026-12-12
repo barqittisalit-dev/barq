@@ -3,9 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PF5GZMZQ"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());</script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-PF5GZMZQ"></script>
+<script>gtag('js',new Date());gtag('config','GTM-PF5GZMZQ');</script>
 <title>برق - Barq Al-Contact</title>
+<meta name="description" content="برق الاتصال لتقنية المعلومات - دليلك الشامل لشحن رصيد اوريدو الكويت ودفع الفواتير بأسهل الطرق وأسرعها. منصة مستقلة معتمدة في دبي.">
+<link rel="canonical" href="https://barqittisalit-dev.github.io/barq/">
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -81,9 +87,22 @@ footer .cols a:hover{color:#ff4757}
 .cpr{display:flex;justify-content:center;align-items:center;gap:14px;padding:14px 15px;margin-top:12px;border-top:1px solid rgba(255,255,255,.07)}
 .cpr span{font-size:10px;color:#555}
 .cpr a{font-size:10px;color:#e30613;text-decoration:none;font-weight:600}
+.affil-banner{background:#fff3cd;border-bottom:1px solid #ffc107;padding:8px 15px;text-align:center;font-size:11px;color:#856404;line-height:1.6}
+.affil-banner strong{color:#e30613}
+.cookie-banner{position:fixed;bottom:0;left:0;right:0;background:#1b1b2f;color:#fff;padding:14px 15px;z-index:9999;display:none;box-shadow:0 -2px 10px rgba(0,0,0,.2)}
+.cookie-banner.show{display:block}
+.cookie-inner{max-width:460px;margin:0 auto;text-align:center}
+.cookie-banner p{font-size:11px;line-height:1.7;margin-bottom:10px;color:#ccc}
+.cookie-banner a{color:#ff4757;text-decoration:underline}
+.cookie-btns{display:flex;gap:8px;justify-content:center}
+.cookie-btns button{border:0;border-radius:8px;padding:8px 20px;font-size:12px;font-weight:700;cursor:pointer;font-family:inherit}
+.btn-accept{background:#e30613;color:#fff}
+.btn-reject{background:rgba(255,255,255,.15);color:#fff}
 </style>
 </head>
 <body>
+
+<div class="affil-banner">هذا الموقع هو <strong>دليل وخدمة مساعدة مستقلة</strong>، ولسنا الموقع الرسمي لشركة أوريدو (Ooredoo). جميع العلامات التجارية ملك لأصحابها.</div>
 
 <div id="topnav"><div>
   <button class="burgr" onclick="openNav()"><i></i><i></i><i></i></button>
@@ -149,7 +168,7 @@ footer .cols a:hover{color:#ff4757}
     <div class="card"><button class="hd" onclick="toggle(this)"><div class="plus">+</div><span>هل يمكنني شحن رصيد لرقم شخص آخر؟</span></button><div class="ans"><p>بالتأكيد، يمكنك شحن الرصيد لأي رقم اوريدو سواء كان رقمك الشخصي أو رقم أي شخص آخر. فقط أدخل الرقم المراد شحنه.</p></div></div>
     <div class="card"><button class="hd" onclick="toggle(this)"><div class="plus">+</div><span>كيف أدفع فاتورة اوريدو الشهرية؟</span></button><div class="ans"><p>اختر "دفع فواتير اوريدو" من الصفحة الرئيسية، ثم أدخل رقم الحساب أو رقم الهاتف وسيتم عرض الفاتورة المستحقة. اختر طريقة الدفع وأكمل العملية.</p></div></div>
     <div class="card"><button class="hd" onclick="toggle(this)"><div class="plus">+</div><span>ما الفرق بين شحن الرصيد وإعادة التعبئة؟</span></button><div class="ans"><p>شحن الرصيد يضيف رصيداً جديداً لخطك مسبق الدفع، بينما إعادة التعبئة تجدد باقتك الحالية (بيانات، مكالمات، رسائل) عند انتهائها أو قبل انتهائها.</p></div></div>
-    <div class="card"><button class="hd" onclick="toggle(this)"><div class="plus">+</div><span>هل هناك حد أدنى أو أقصى لمبلغ الشحن؟</span></button><div class="ans"><p>الحد الأدنى للشحن هو 1 ريال والحد الأقصى يختلف حسب طريقة الدفع المستخدمة. البطاقات البنكية تسمح بشحن حتى 500 ريال في العملية الواحدة.</p></div></div>
+    <div class="card"><button class="hd" onclick="toggle(this)"><div class="plus">+</div><span>هل هناك حد أدنى أو أقصى لمبلغ الشحن؟</span></button><div class="ans"><p>الحد الأدنى للشحن هو 1 دينار كويتي والحد الأقصى يختلف حسب طريقة الدفع المستخدمة. البطاقات البنكية تسمح بشحن حتى 50 دينار كويتي في العملية الواحدة.</p></div></div>
     <div class="card"><button class="hd" onclick="toggle(this)"><div class="plus">+</div><span>ماذا أفعل إذا لم يصل الشحن؟</span></button><div class="ans"><p>إذا لم يصل الشحن خلال 10 دقائق، تأكد أولاً من صحة الرقم المُدخل. إذا كان صحيحاً، تواصل مع خدمة العملاء عبر قسم "الدعم الفني" مع ذكر رقم العملية.</p></div></div>
     <div class="card"><button class="hd" onclick="toggle(this)"><div class="plus">+</div><span>هل يمكنني استرجاع مبلغ الشحن؟</span></button><div class="ans"><p>يمكن استرجاع المبلغ فقط في حالة فشل عملية الشحن. إذا تم الشحن بنجاح للرقم الصحيح فلا يمكن الاسترجاع. في حالة الشحن لرقم خاطئ، تواصل مع الدعم الفني فوراً.</p></div></div>
     <div class="card"><button class="hd" onclick="toggle(this)"><div class="plus">+</div><span>هل أحتاج لإنشاء حساب لاستخدام برق؟</span></button><div class="ans"><p>يمكنك الشحن كزائر بدون حساب. لكن إنشاء حساب يتيح لك مزايا إضافية مثل حفظ الأرقام المفضلة، سجل المعاملات، والحصول على عروض حصرية.</p></div></div>
@@ -160,8 +179,9 @@ footer .cols a:hover{color:#ff4757}
   </div>
 
   <div class="pg-legal">
-    <h3 class="sec-t">الصفحات القانونية</h3>
+    <h3 class="sec-t">الصفحات القانونية والمعلومات</h3>
     <div class="row">
+      <a href="about.html"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-6h2v6zm0-8h-2V7h2v4z"/></svg><span>من نحن واتصل بنا</span></a>
       <a href="privacy.html"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg><span>سياسة الخصوصية</span></a>
       <a href="terms.html"><svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg><span>الشروط والأحكام</span></a>
       <a href="refund.html"><svg viewBox="0 0 24 24"><path d="M21 18v1c0 1.1-.9 2-2 2H5c-1.1 0-2-.9-2-2V5c0-1.1.9-2 2-2h14c1.1 0 2 .9 2 2v1h-9c-1.1 0-2 .9-2 2v8c0 1.1.9 2 2 2h9zm-9-2h10V8H12v8zm4-2.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg><span>سياسة الاسترجاع</span></a>
@@ -174,8 +194,9 @@ footer .cols a:hover{color:#ff4757}
 <div id="drawer">
   <div class="top"><img src="logo.jpg" alt="Barq"> <button class="xbtn" onclick="closeNav()">&times;</button></div>
   <nav>
-    <a href="#">الرئيسية</a><a href="#">شحن الرصيد</a><a href="#">دفع الفواتير</a>
-    <a href="#">العروض والباقات</a><a href="#">خدمة العملاء</a>
+    <a href="index.html">الرئيسية</a><a href="about.html">من نحن</a><a href="about.html#contact">اتصل بنا</a>
+    <a href="privacy.html">سياسة الخصوصية</a><a href="terms.html">الشروط والأحكام</a>
+    <a href="refund.html">سياسة الاسترجاع</a><a href="disclaimer.html">إخلاء المسؤولية</a>
   </nav>
 </div>
 
@@ -191,7 +212,7 @@ footer .cols a:hover{color:#ff4757}
     </div>
     <div>
       <h4>روابط مهمة</h4>
-      <a href="privacy.html">سياسة الخصوصية</a><a href="terms.html">الشروط والأحكام</a><a href="refund.html">سياسة الاسترجاع</a><a href="disclaimer.html">إخلاء المسؤولية</a>
+      <a href="about.html">من نحن</a><a href="privacy.html">سياسة الخصوصية</a><a href="terms.html">الشروط والأحكام</a><a href="refund.html">سياسة الاسترجاع</a><a href="disclaimer.html">إخلاء المسؤولية</a>
     </div>
   </div>
   <div class="soc">
@@ -204,10 +225,18 @@ footer .cols a:hover{color:#ff4757}
     <b>برق الاتصال لتقنية المعلومات</b>
     <small>رخصة موحدة رقم: 1167730</small>
     <small>مكتب رقم 316، الخبيصي، دبي، الإمارات العربية المتحدة</small>
+    <small style="margin-top:4px;display:block">البريد الإلكتروني: <a href="mailto:support@barqalcontact.com" style="color:#e30613;text-decoration:none">support@barqalcontact.com</a></small>
   </div>
   <div class="disc">إخلاء مسؤولية: هذا الموقع هو منصة دليل ومساعدة إلكترونية مستقلة يهدف إلى توجيه ومساعدة المستخدمين بمعلومات وتفاصيل حول طرق وخطوات شحن رصيد أوريدو الكويت. نحن لسنا الجهة الرسمية أو البوابة المباشرة لشركة أوريدو، وجميع العلامات التجارية والأسماء المذكورة هي ملك لأصحابها وتُستخدم بغرض التوجيه والإرشاد فقط.</div>
   <div class="cpr"><span>&copy; 2026 جميع الحقوق محفوظة</span> <a href="en.html">English</a></div>
 </footer>
+
+<div id="cookieBanner" class="cookie-banner">
+<div class="cookie-inner">
+<p>نستخدم ملفات تعريف الارتباط (الكوكيز) لتحسين تجربتك وتحليل استخدام الموقع. يمكنك قراءة <a href="privacy.html">سياسة الخصوصية</a> لمزيد من التفاصيل.</p>
+<div class="cookie-btns"><button class="btn-accept" onclick="acceptCookies()">قبول الكل</button><button class="btn-reject" onclick="rejectCookies()">رفض غير الضرورية</button></div>
+</div>
+</div>
 
 <script>
 function openNav(){document.getElementById('drawer').classList.add('on');document.getElementById('overlay').classList.add('on')}
@@ -219,6 +248,21 @@ function toggle(btn){
   for(var i=0;i<all.length;i++) all[i].classList.remove('active');
   if(!open) c.classList.add('active');
 }
+function acceptCookies(){
+  gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});
+  localStorage.setItem('cookie_consent','accepted');
+  document.getElementById('cookieBanner').classList.remove('show');
+}
+function rejectCookies(){
+  gtag('consent','update',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied'});
+  localStorage.setItem('cookie_consent','rejected');
+  document.getElementById('cookieBanner').classList.remove('show');
+}
+(function(){
+  var c=localStorage.getItem('cookie_consent');
+  if(!c){document.getElementById('cookieBanner').classList.add('show');}
+  else if(c==='accepted'){gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}
+})();
 </script>
 </body>
 </html>
